@@ -130,6 +130,46 @@
       },
       {
         "language": "en",
+        "navbar": {
+          "links": [
+            {
+              "label": "Signal",
+              "href": "https://signal.phoenixpush.app"
+            },
+            {
+              "label": "For businesses",
+              "href": "https://zniklez.com/enterprise"
+            }
+          ],
+          "primary": {
+            "type": "button",
+            "label": "Sign in",
+            "href": "https://switch.phoenixpush.app"
+          }
+        },
+        "footer": {
+          "links": [
+            {
+              "header": "ZNIKLEZ",
+              "items": [
+                { "label": "zniklez.ai", "href": "https://zniklez.ai" },
+                { "label": "www.zniklez.com", "href": "https://www.zniklez.com" },
+                { "label": "Signal", "href": "https://signal.phoenixpush.app" },
+                { "label": "New app zniklez.si", "href": "https://zniklez.si" },
+                { "label": "For businesses", "href": "https://zniklez.com/enterprise" }
+              ]
+            },
+            {
+              "header": "Legal",
+              "items": [
+                { "label": "Imprint", "href": "https://www.zniklez.com/impressum" },
+                { "label": "Privacy policy", "href": "https://phoenixpush.app/legal/datenschutz.html" },
+                { "label": "Terms", "href": "https://phoenixpush.app/legal/agb.html" },
+                { "label": "AI transparency", "href": "/en/trust/ai-transparency" }
+              ]
+            }
+          ]
+        },
         "groups": [
           {
             "group": "Start",
@@ -227,5 +267,9 @@
         ]
       }
     ]
-  }
+  },
+  "redirects": [
+    { "source": "/en/knowledge", "destination": "/en/knowledge/overview" },
+    { "source": "/en/ai-transparency", "destination": "/en/trust/ai-transparency" }
+  ]
 }
