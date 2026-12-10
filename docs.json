@@ -134,17 +134,62 @@
           {
             "group": "Start",
             "icon": "house",
-            "pages": ["en/index"]
+            "pages": ["en/index", "en/start/what-you-can-do"]
           },
           {
             "group": "Knowledge",
             "icon": "book-open",
-            "pages": ["en/knowledge"]
+            "pages": ["en/knowledge/overview"]
+          },
+          {
+            "group": "For members",
+            "icon": "user",
+            "pages": [
+              "en/members/first-steps",
+              "en/members/companions",
+              "en/members/my-space",
+              "en/members/settings",
+              "en/members/human-control",
+              "en/members/possibilities"
+            ]
+          },
+          {
+            "group": "Creator",
+            "icon": "music",
+            "pages": [
+              "en/creator/artist-studio",
+              "en/creator/fan-portal-avatar-stage",
+              "en/creator/industry-gate"
+            ]
+          },
+          {
+            "group": "Business",
+            "icon": "building",
+            "pages": [
+              "en/business/for-entrepreneurs",
+              "en/business/enterprise",
+              "en/business/partners"
+            ]
+          },
+          {
+            "group": "Academy",
+            "icon": "graduation-cap",
+            "pages": ["en/academy/overview"]
+          },
+          {
+            "group": "City portals",
+            "icon": "city",
+            "pages": ["en/city-portals/overview"]
           },
           {
             "group": "Trust",
             "icon": "shield-halved",
-            "pages": ["en/ai-transparency"]
+            "pages": ["en/trust/ai-transparency", "en/trust/privacy"]
+          },
+          {
+            "group": "FAQ",
+            "icon": "circle-question",
+            "pages": ["en/faq"]
           },
           {
             "group": "Status",
