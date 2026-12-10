@@ -2,7 +2,7 @@
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "ZNIKLEZ Docs",
-  "description": "ZNIKLEZ erklärt: was es gibt, was live ist, was Zielbild ist und wie du hineinkommst.",
+  "description": "ZNIKLEZ erklärt: was es gibt, was live ist, was in Arbeit ist und wie du hineinkommst.",
   "colors": {
     "primary": "#A15C00",
     "light": "#FFC700",
