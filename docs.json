@@ -1,73 +1,186 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "version": 2,
-  "name": "Mintlify Starter Kit",
+  "name": "ZNIKLEZ Docs",
+  "description": "ZNIKLEZ erklärt: was es gibt, was live ist, was Zielbild ist und wie du hineinkommst.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
-  },
-  "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
+    "primary": "#A15C00",
+    "light": "#FFC700",
+    "dark": "#AE6A00"
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/zniklez-light.svg",
+    "dark": "/logo/zniklez-dark.svg",
+    "href": "https://www.zniklez.com"
+  },
+  "favicon": "/favicon.png",
+  "appearance": {
+    "default": "light",
+    "strict": false
+  },
+  "background": {
+    "color": {
+      "light": "#FFFCF5",
+      "dark": "#15110A"
+    }
+  },
+  "fonts": {
+    "family": "Inter"
+  },
+  "styling": {
+    "eyebrows": "section"
+  },
+  "search": {
+    "prompt": "Suchen …"
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "Signal",
+        "href": "https://signal.phoenixpush.app"
+      },
+      {
+        "label": "Für Unternehmen",
+        "href": "https://zniklez.com/enterprise"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Anmelden",
+      "href": "https://switch.phoenixpush.app"
     }
   },
-  "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
+  "navigation": {
+    "languages": [
+      {
+        "language": "de",
+        "default": true,
+        "groups": [
+          {
+            "group": "Start",
+            "icon": "house",
+            "pages": ["index", "start/was-du-tun-kannst"]
+          },
+          {
+            "group": "Knowledge",
+            "icon": "book-open",
+            "pages": ["knowledge/ueberblick"]
+          },
+          {
+            "group": "Für Mitglieder",
+            "icon": "user",
+            "pages": [
+              "mitglieder/erste-schritte",
+              "mitglieder/begleiter",
+              "mitglieder/mein-space",
+              "mitglieder/einstellungen",
+              "mitglieder/human-control",
+              "mitglieder/moeglichkeiten"
+            ]
+          },
+          {
+            "group": "Creator",
+            "icon": "music",
+            "pages": [
+              "creator/artist-studio",
+              "creator/fan-portal-avatar-stage",
+              "creator/industry-gate"
+            ]
+          },
+          {
+            "group": "Unternehmen",
+            "icon": "building",
+            "pages": [
+              "unternehmen/fuer-unternehmer",
+              "unternehmen/enterprise",
+              "unternehmen/partner"
+            ]
+          },
+          {
+            "group": "Academy",
+            "icon": "graduation-cap",
+            "pages": ["academy/ueberblick"]
+          },
+          {
+            "group": "City-Portale",
+            "icon": "city",
+            "pages": ["city-portale/ueberblick"]
+          },
+          {
+            "group": "Vertrauen",
+            "icon": "shield-halved",
+            "pages": ["vertrauen/ki-transparenz", "vertrauen/datenschutz"]
+          },
+          {
+            "group": "FAQ",
+            "icon": "circle-question",
+            "pages": ["faq"]
+          },
+          {
+            "group": "Status",
+            "icon": "signal",
+            "pages": ["status"]
+          },
+          {
+            "group": "Kontakt",
+            "icon": "envelope",
+            "pages": ["kontakt"]
+          }
+        ]
+      },
+      {
+        "language": "en",
+        "groups": [
+          {
+            "group": "Start",
+            "icon": "house",
+            "pages": ["en/index"]
+          },
+          {
+            "group": "Knowledge",
+            "icon": "book-open",
+            "pages": ["en/knowledge"]
+          },
+          {
+            "group": "Trust",
+            "icon": "shield-halved",
+            "pages": ["en/ai-transparency"]
+          },
+          {
+            "group": "Status",
+            "icon": "signal",
+            "pages": ["en/status"]
+          },
+          {
+            "group": "Contact",
+            "icon": "envelope",
+            "pages": ["en/contact"]
+          }
+        ]
+      }
     ]
   },
   "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    "links": [
+      {
+        "header": "ZNIKLEZ",
+        "items": [
+          { "label": "zniklez.ai", "href": "https://zniklez.ai" },
+          { "label": "www.zniklez.com", "href": "https://www.zniklez.com" },
+          { "label": "Signal", "href": "https://signal.phoenixpush.app" },
+          { "label": "Neue App zniklez.si", "href": "https://zniklez.si" },
+          { "label": "Für Unternehmen", "href": "https://zniklez.com/enterprise" }
+        ]
+      },
+      {
+        "header": "Rechtliches",
+        "items": [
+          { "label": "Impressum", "href": "https://www.zniklez.com/impressum" },
+          { "label": "Datenschutz", "href": "https://phoenixpush.app/legal/datenschutz.html" },
+          { "label": "AGB", "href": "https://phoenixpush.app/legal/agb.html" },
+          { "label": "KI-Transparenz", "href": "/vertrauen/ki-transparenz" }
+        ]
+      }
+    ]
   }
 }
